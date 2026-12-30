@@ -1302,7 +1302,7 @@ facebook.com, 2277615732660543, DIRECT, c3e20eee3f780d68
 #fb end
 
 #Bigo start
-bigo.sg,a8cxhaooxu,DIRECT
+bigo.sg,5f1sh40v7q,DIRECT
 bigo.sg, q9hk29ki8d, RESELLER
 triplelift.com, 14819, RESELLER, 6c33edb13117fd86
 triplelift.com, 14819-EB, RESELLER, 6c33edb13117fd86
